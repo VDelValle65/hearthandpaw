@@ -70,6 +70,7 @@ export function Testimonials() {
           ))}
         </div>
 
+        <div className="flex flex-col items-center gap-3">
         <div className="flex items-center gap-3">
           <Button variant="ghost" size="icon-lg" className="rounded-full hover:bg-background" onClick={() => go(-1)}>
             <ChevronLeft aria-hidden="true" />
@@ -103,10 +104,15 @@ export function Testimonials() {
             size="icon-lg"
             className="rounded-full hover:bg-background"
             onClick={() => setPaused((p) => !p)}
+            aria-describedby="stories-rotation-hint"
           >
             {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
             <span className="sr-only">{paused ? 'Resume rotation' : 'Pause rotation'}</span>
           </Button>
+        </div>
+        <p id="stories-rotation-hint" className="text-sm leading-relaxed text-pretty text-muted-foreground">
+          Stories rotate slowly and pause automatically on hover, focus, or when you press a button.
+        </p>
         </div>
         <p className="sr-only" aria-live="polite">
           Showing story {index + 1} of {testimonials.length}: {current.petName}
