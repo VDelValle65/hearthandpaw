@@ -111,7 +111,7 @@ export function Testimonials() {
           </Button>
         </div>
         <p id="stories-rotation-hint" className="text-sm leading-relaxed text-pretty text-muted-foreground">
-          Stories rotate slowly and pause automatically on hover, focus, or when you press an arrow.
+          Stories rotate slowly and pause automatically on hover, focus, or when you press an arrow or pause.
         </p>
         </div>
         <p className="sr-only" aria-live="polite">
